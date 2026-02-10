@@ -1,104 +1,83 @@
-📊 Credit Card Performance Dashboard – Power BI
-📌 Project Overview
+# 📊 Credit Card Performance Dashboard – Power BI
 
-This Power BI dashboard provides a comprehensive analysis of credit card performance and revenue trends. It helps identify top-performing credit cards, understand revenue drivers, and analyze customer spending behavior across multiple dimensions.
+## 📌 Project Overview
+This Power BI dashboard provides a comprehensive analysis of **credit card performance and revenue trends**. It helps identify **top-performing credit cards**, understand **revenue drivers**, and analyze customer spending behavior across multiple dimensions.
 
-The dashboard is designed for business users, analysts, and decision-makers to quickly track key financial metrics and uncover actionable insights.
+The dashboard is designed for **business users, analysts, and decision-makers** to quickly track key financial metrics and uncover actionable insights.
 
-🎯 Objectives
+---
 
-Identify which credit card is selling faster
+## 🎯 Objectives
+- Identify **which credit card is selling faster**
+- Analyze **which card generates the highest revenue**
+- Track **key financial metrics** for overall performance
+- Understand revenue distribution across customer and spending segments
 
-Analyze which card generates the highest revenue
+---
 
-Track key financial metrics for overall performance
+## 📊 Data Source
+- Data sourced from an **Excel file downloaded from the internet**
+- Data cleaned, transformed, and modeled in **Power BI**
+- Relationships and calculated measures created using **DAX**
 
-Understand revenue distribution across customer and spending segments
+---
 
-📊 Data Source
+## 📈 Key Metrics (KPIs)
+- **Total Amount**
+- **Total Interest Earned**
+- **Annual Fees Collected**
+- **Total Revenue Generated**
 
-The dataset was sourced from an Excel file downloaded from the internet
+---
 
-The data was cleaned, transformed, and modeled within Power BI
+## 📊 Dashboard Insights
+- **Revenue by Card Category**
+- **Revenue by Expenditure Type**
+- **Revenue by Education Category**
+- **Revenue by Customer Job**
+- **Card-wise Sales & Revenue Comparison**
+- **Weekly Trends using Week Number**
 
-Relationships and calculated measures were created using DAX
+---
 
-📈 Key Metrics (KPIs)
+## 🛠 Visualizations Used
+- **Tables** – Detailed metrics and data breakdown  
+- **Bar Charts** – Category-wise and card-wise comparisons  
+- **Column Charts** – Revenue and sales trends  
+- **Slicers** – Interactive filtering by card type, category, and time  
 
-Total Amount
+---
 
-Total Interest Earned
+## 🧮 DAX Functions Used
+- `CALCULATE()` – Advanced measure calculations  
+- `SWITCH()` – Conditional logic and dynamic categorization  
+- `WEEKNUM()` – Weekly trend analysis  
 
-Annual Fees Collected
+---
 
-Total Revenue Generated
+## 🧩 Features
+- Interactive dashboard with slicers  
+- Dynamic KPIs powered by DAX  
+- Clear visualization of revenue drivers  
+- User-friendly and business-focused layout  
 
-📊 Dashboard Insights
+---
 
-The dashboard provides insights across the following dimensions:
+## 🏆 Business Value
+- Identifies **high-performing credit cards**
+- Enables **data-driven decision-making**
+- Provides insights into **customer spending behavior**
+- Useful for **finance, sales, and strategy teams**
 
-Revenue by Card Category
+---
 
-Revenue by Expenditure Type
+## 🚀 Tools & Technologies
+- **Power BI Desktop**
+- **Microsoft Excel**
+- **DAX (Data Analysis Expressions)**
 
-Revenue by Education Category
+---
 
-Revenue by Customer Job
-
-Card-wise Sales & Revenue Comparison
-
-Weekly Trends using Week Number
-
-🛠 Visualizations Used
-
-Tables – Detailed data view and metrics breakdown
-
-Bar Charts – Card-wise and category-wise comparisons
-
-Column Charts – Revenue and sales trends
-
-Slicers – Interactive filtering by card type, category, and time
-
-🧮 DAX Functions Used
-
-The following DAX functions were implemented to create dynamic calculations and logic:
-
-CALCULATE() – For advanced measure calculations
-
-SWITCH() – For conditional logic and categorization
-
-WEEKNUM() – For weekly trend analysis
-
-🧩 Features
-
-Interactive filtering using slicers
-
-Dynamic KPI calculations using DAX
-
-Clear visualization of revenue drivers
-
-User-friendly layout for quick insights
-
-🏆 Business Value
-
-Helps identify high-performing credit cards
-
-Supports data-driven decision-making
-
-Enables better understanding of customer spending behavior
-
-Useful for finance, sales, and strategy teams
-
-🚀 Tools & Technologies
-
-Power BI Desktop
-
-Microsoft Excel
-
-DAX (Data Analysis Expressions)
-
-📂 How to Use
-
-Open the .pbix file in Power BI Desktop
-
-Explore KPIs and visual insights to analyze card performance
+## 📂 How to Use
+1. Open the `.pbix` file in **Power BI Desktop**
+2. Analyze KPIs and visual insights
